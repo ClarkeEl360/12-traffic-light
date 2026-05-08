@@ -19,6 +19,7 @@ Your project is complete when you have:
 - created the general page layout using semantic HTML5 elements
 - used CSS Grid template areas to build the traffic light
 - written the JavaScript needed to handle the switching and timing of the traffic light
+- Submitted your repo web address using the [GitHub URL Form](https://forms.gle/diNodcRDNmEKQ5TW9)
 
 ## 🔗 Resources
 
@@ -99,8 +100,6 @@ section {
 </details>
 
 
-<!-- Commented out
-
 <details>
 
 <summary>Part 3: Styling the Traffic Light Housing</summary>
@@ -130,17 +129,17 @@ You'll use CSS Grid to stack the traffic lights vertically. There will be a gap 
 /* Define special CSS class named 'on' */
 /* Controls what lights look like when they are lit up */
 
-.red-light.on {
+#red-light.on {
   background-color: red;
   box-shadow: 0 0 20px #f00;
 }
 
-.yellow-light.on {
+#yellow-light.on {
   background-color: yellow;
   box-shadow: 0 0 20px #fc0;
 }
 
-.green-light.on {
+#green-light.on {
   background-color: green;
   box-shadow: 0 0 20px #0f0;
 }
@@ -196,5 +195,3 @@ cycle();
 ```
 
 </details>
-
--->
